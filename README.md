@@ -1,6 +1,6 @@
 # Gradle & Docker Pipeline (TeamCity Samples)
 
-2026-06-13 Update
+2026-06-13 Update: new feature
 
 This is a sample Java project for TeamCity.
 
